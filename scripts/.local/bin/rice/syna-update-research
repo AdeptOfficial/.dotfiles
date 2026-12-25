@@ -35,7 +35,7 @@ starship                    starship/starship                -     -
 neovim                      neovim/neovim                    -     -
 linux-cachyos               CachyOS/linux-cachyos            -     kernel
 nvidia-utils                NVIDIA/open-gpu-kernel-modules   -     nvidia
-systemd                     systemd/systemd                  -     -
+systemd                     systemd/systemd                  263   -
 coolercontrold              gitlab:coolercontrol/coolercontrol -   cooler
 coolercontrol               gitlab:coolercontrol/coolercontrol -   cooler
 vesktop-bin                 Vencord/Vesktop                  -     -
